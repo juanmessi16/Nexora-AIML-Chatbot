@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="id">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   NEXORA
+  </title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+  <style>
+   :root {
+            --bg-void: #05070d;
+            --bg-panel: #0b0f1a;
+            --bg-panel-2: #101524;
+            --line: rgba(120, 170, 255, 0.14);
+            --cyan: #4fe3d1;
+            --violet: #8b7bff;
+            --text: #e7ecf7;
+            --text-dim: #7c88a6;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+            background: radial-gradient(circle at 20% 15%, #101a30 0%, var(--bg-void) 55%);
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            inset: -10%;
+            background-image:
+                linear-gradient(var(--line) 1px, transparent 1px),
+                linear-gradient(90deg, var(--line) 1px, transparent 1px);
+            background-size: 42px 42px;
+            mask-image: radial-gradient(circle at 50% 40%, black 0%, transparent 70%);
+            animation: drift 40s linear infinite;
+            z-index: 0;
+        }
+
+        @keyframes drift {
+            from { transform: translate(0, 0); }
+            to { transform: translate(-42px, -42px); }
+        }
+
+        .app-shell {
+            position: relative;
+            z-index: 1;
+            width: 100%;
+            max-width: 440px;
+            height: 88vh;
+            background: linear-gradient(180deg, var(--bg-panel) 0%, var(--bg-panel-2) 100%);
+            border: 1px solid var(--line);
+            border-radius: 18px;
+            box-shadow:
+                0 0 0 1px rgba(79, 227, 209, 0.05),
+                0 30px 80px -20px rgba(0, 0, 0, 0.7),
+                0 0 60px -10px rgba(139, 123, 255, 0.15);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        .screen { display: flex; flex-direction: column; height: 100%; position: relative; }
+
+        .avatar {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 0.95em;
+            color: #05070d;
+            flex-shrink: 0;
+            background: linear-gradient(135deg, var(--cyan), var(--violet));
+        }
+
+        .chat-header {
+            padding: 20px 22px;
+            border-bottom: 1px solid var(--line);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: rgba(255, 255, 255, 0.015);
+            position: relative;
+        }
+
+        .header-left {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .chat-header .title {
+            font-weight: 700;
+            font-size: 1.15em;
+            letter-spacing: 0.04em;
+            color: var(--cyan);
+            text-shadow: 0 0 10px rgba(79, 227, 209, 0.2);
+        }
+
+        .chat-header .subtitle {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.75em;
+            color: var(--text-dim);
+            margin-top: 4px;
+        }
+
+        .menu-btn {
+            background: transparent;
+            border: none;
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            width: 24px;
+            height: 18px;
+            padding: 0;
+            transition: transform 0.2s;
+        }
+
+        .menu-btn span {
+            width: 100%;
+            height: 2px;
+            background-color: var(--cyan);
+            border-radius: 2px;
+            box-shadow: 0 0 6px rgba(79, 227, 209, 0.5);
+            transition: all 0.3s;
+        }
+
+        .menu-btn:hover { transform: scale(1.05); }
+
+        .dropdown-menu {
+            position: absolute;
+            top: 70px;
+            right: 22px;
+            background: rgba(11, 15, 26, 0.95);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(10px);
+            width: 200px;
+            display: none;
+            flex-direction: column;
+            z-index: 100;
+            overflow: hidden;
+            animation: dropdownFade 0.2s ease-out;
+        }
+
+        @keyframes dropdownFade {
+            from { opacity: 0; transform: translateY(-8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .dropdown-menu.show { display: flex; }
+
+        .dropdown-item {
+            padding: 12px 16px;
+            color: var(--text);
+            font-size: 0.9em;
+            cursor: pointer;
+            border-bottom: 1px solid rgba(120, 170, 255, 0.06);
+            transition: background 0.15s, color 0.15s;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+        }
+
+        .dropdown-item:last-child { border-bottom: none; }
+        .dropdown-item:hover {
+            background: rgba(139, 123, 255, 0.12);
+            color: var(--cyan);
+        }
+
+        .chat-box {
+            flex: 1;
+            padding: 20px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .chat-box::-webkit-scrollbar { width: 6px; }
+        .chat-box::-webkit-scrollbar-thumb {
+            background: rgba(139, 123, 255, 0.25);
+            border-radius: 3px;
+        }
+
+        .msg {
+            padding: 11px 15px;
+            border-radius: 14px;
+            max-width: 78%;
+            word-wrap: break-word;
+            line-height: 1.5;
+            font-size: 0.95em;
+            animation: rise 0.25s ease-out;
+        }
+
+        @keyframes rise {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .msg.bot {
+            background: rgba(139, 123, 255, 0.08);
+            border: 1px solid rgba(139, 123, 255, 0.25);
+            color: var(--text);
+            align-self: flex-start;
+            border-bottom-left-radius: 4px;
+        }
+
+        .msg.user {
+            background: linear-gradient(135deg, #1c8f82, #4fe3d1);
+            color: #05130f;
+            font-weight: 500;
+            align-self: flex-end;
+            border-bottom-right-radius: 4px;
+        }
+
+        .typing {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.78em;
+            color: var(--cyan);
+            display: none;
+            align-self: flex-start;
+            margin: 0 20px 4px;
+            letter-spacing: 0.03em;
+        }
+
+        .typing::after {
+            content: "";
+            display: inline-block;
+            width: 1ch;
+            animation: dots 1.2s steps(4) infinite;
+            vertical-align: bottom;
+        }
+
+        @keyframes dots {
+            0% { content: ""; }
+            25% { content: "."; }
+            50% { content: ".."; }
+            75% { content: "..."; }
+        }
+
+        .input-area {
+            display: flex;
+            padding: 16px;
+            border-top: 1px solid var(--line);
+            background: rgba(255, 255, 255, 0.015);
+            gap: 10px;
+        }
+
+        .input-area input {
+            flex: 1;
+            padding: 12px 16px;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            outline: none;
+            font-size: 0.95em;
+            font-family: 'Space Grotesk', sans-serif;
+            color: var(--text);
+            transition: border-color 0.15s ease, box-shadow 0.15s ease;
+        }
+
+        .input-area input::placeholder { color: var(--text-dim); }
+        .input-area input:focus {
+            border-color: var(--cyan);
+            box-shadow: 0 0 0 3px rgba(79, 227, 209, 0.12);
+        }
+
+        .input-area button {
+            background: linear-gradient(135deg, var(--cyan), var(--violet));
+            color: #05070d;
+            border: none;
+            padding: 0 20px;
+            border-radius: 12px;
+            cursor: pointer;
+            font-weight: 700;
+            font-family: 'Space Grotesk', sans-serif;
+            transition: filter 0.15s ease, transform 0.1s ease;
+        }
+
+        .input-area button:hover { filter: brightness(1.1); }
+        .input-area button:active { transform: scale(0.96); }
+
+        .voice-btn {
+            width: 48px;
+            padding: 0 !important;
+            font-size: 1.1em;
+        }
+
+        .voice-btn.is-listening {
+            background: linear-gradient(135deg, #ff8090, #ff5064);
+            animation: voice-pulse 1s ease-in-out infinite;
+        }
+
+        .voice-output-btn {
+            background: transparent;
+            border: none;
+            color: var(--cyan);
+            cursor: pointer;
+            font-size: 1em;
+            margin-top: 6px;
+            padding: 2px 0;
+        }
+
+        @keyframes voice-pulse {
+            50% { transform: scale(0.93); }
+        }
+  </style>
+ </head>
+ <body>
+  <div class="app-shell">
+   <div class="screen" id="screen-chat">
+    <div class="chat-header">
+     <div class="header-left">
+      <div class="avatar">
+       N
+      </div>
+      <div>
+       <div class="title">
+        Nexora
+       </div>
+      </div>
+     </div>
+     <button aria-label="Menu" class="menu-btn" id="menu-btn" onclick="toggleMenu(event)">
+      <span>
+      </span>
+      <span>
+      </span>
+      <span>
+      </span>
+     </button>
+     <div class="dropdown-menu" id="dropdown-menu">
+      <div class="dropdown-item" onclick="newChat()">
+        Percakapan Baru
+      </div>
+      <a class="dropdown-item" href="history.html" onclick="prepareHistoryNavigation()">
+        Telusuri Percakapan
+      </a>
+     </div>
+    </div>
+    <div class="chat-box" id="chat-box">
+    </div>
+    <div class="typing" id="typing-indicator">
+     sedang mengetik....
+    </div>
+    <div class="input-area">
+     <input autocomplete="off" autofocus="" id="user-input" placeholder="Masukkan teks..." type="text"/>
+     <button aria-label="Masukkan pesan dengan suara" class="voice-btn" id="voice-btn" onclick="startVoiceInput()" type="button">
+      🎤
+     </button>
+     <button onclick="sendMessage()">
+      Kirim
+     </button>
+    </div>
+   </div>
+  </div>
+  <script>
+   const inputField = document.getElementById("user-input");
+        const chatBox = document.getElementById("chat-box");
+        const typingIndicator = document.getElementById("typing-indicator");
+        const dropdownMenu = document.getElementById("dropdown-menu");
+        const voiceButton = document.getElementById("voice-btn");
+        const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+        let currentConversation = [];
+let currentTitle = "";
+let currentConversationId = null;
+let speechRecognition = null;
+let isListening = false;
+
+        const welcomeMessage =
+            "Welcome Stranger! Saya NEXORA, asisten virtual berbasis AIML. Mau mulai dari mana hari ini?";
+
+        window.onload = function() {
+    restoreActiveConversation();
+
+};
+
+        window.addEventListener("pagehide", saveActiveConversation);
+
+        window.addEventListener("pageshow", function() {
+            if (localStorage.getItem("nexora_start_new_chat") === "true") {
+                startNewConversation();
+            }
+        });
+
+        window.addEventListener("click", function(event) {
+            const menuBtn = document.getElementById("menu-btn");
+            if (!menuBtn.contains(event.target) && !dropdownMenu.contains(event.target)) {
+                dropdownMenu.classList.remove("show");
+            }
+        });
+
+        function toggleMenu(event) {
+            event.stopPropagation();
+            dropdownMenu.classList.toggle("show");
+        }
+
+        function newChat() {
+
+            dropdownMenu.classList.remove("show");
+
+            // Simpan percakapan sebelumnya
+            saveCurrentConversation();
+
+            // Kosongkan percakapan saat ini
+            startNewConversation();
+        }
+        inputField.addEventListener("keypress", function(event) {
+            if (event.key === "Enter") sendMessage();
+        });
+
+        function appendMessage(sender, text, save = true, includeVoiceOutput = false) {
+
+    const msgDiv = document.createElement("div");
+
+    msgDiv.classList.add("msg", sender);
+
+    msgDiv.textContent = text;
+
+    if (sender === "bot" && includeVoiceOutput) {
+        const voiceOutputButton = document.createElement("button");
+        voiceOutputButton.className = "voice-output-btn";
+        voiceOutputButton.type = "button";
+        voiceOutputButton.setAttribute("aria-label", "Dengarkan jawaban");
+        voiceOutputButton.textContent = "🎧 Dengarkan";
+        voiceOutputButton.onclick = function() {
+            speakText(text);
+        };
+        msgDiv.appendChild(voiceOutputButton);
+    }
+
+    chatBox.appendChild(msgDiv);
+
+    chatBox.scrollTop = chatBox.scrollHeight;
+
+
+    // Simpan pesan ke percakapan saat ini
+    if (save) {
+
+        currentConversation.push({
+            sender: sender,
+            text: text,
+            voiceEnabled: includeVoiceOutput,
+            time: new Date().toLocaleTimeString("id-ID", {
+                hour: "2-digit",
+                minute: "2-digit"
+            })
+        });
+
+        saveActiveConversation();
+
+    }
+}
+
+        function sendMessage(message = inputField.value.trim(), useVoiceReply = false) {
+
+    const text = message.trim();
+
+    if (!text) return;
+
+
+    // Jika ini pesan pertama user,
+    // gunakan sebagai judul percakapan
+    if (currentTitle === "") {
+
+        currentTitle = text;
+
+    }
+
+
+    // Tampilkan pesan user
+    appendMessage("user", text);
+
+    inputField.value = "";
+
+    typingIndicator.style.display = "block";
+
+    chatBox.scrollTop = chatBox.scrollHeight;
+
+
+    setTimeout(() => {
+
+        fetch("/chat", {
+
+            method: "POST",
+
+            headers: {
+                "Content-Type": "application/json"
+            },
+
+            body: JSON.stringify({
+                message: text
+            })
+
+        })
+
+        .then(response => response.json())
+
+        .then(data => {
+
+            typingIndicator.style.display = "none";
+
+            // Tampilkan jawaban NEXORA
+            appendMessage("bot", data.reply, true, useVoiceReply);
+
+            if (useVoiceReply) {
+                speakText(data.reply);
+            }
+
+            // Simpan otomatis
+            saveCurrentConversation();
+
+        })
+
+        .catch(error => {
+
+            typingIndicator.style.display = "none";
+
+            appendMessage(
+                "bot",
+                "Maaf, saya belum dilatih pertanyaan tersebut 😅.",
+                true,
+                useVoiceReply
+            );
+
+            if (useVoiceReply) {
+                speakText("Maaf, saya belum dilatih pertanyaan tersebut 😅.");
+            }
+
+            saveCurrentConversation();
+
+        });
+
+    }, 600);
+}
+        
+
+function saveCurrentConversation() {
+
+    // Jangan simpan kalau belum ada pesan user
+    if (!currentTitle || currentConversation.length === 0) {
+        return;
+    }
+
+
+    // Ambil history yang sudah ada
+    let history =
+        JSON.parse(
+            localStorage.getItem("nexora_history")
+        ) || [];
+
+
+    const conversation = {
+
+        id: currentConversationId || Date.now(),
+
+        title: currentTitle,
+
+        preview: currentTitle,
+
+        date: new Date().toLocaleString("id-ID"),
+
+        messages: currentConversation
+
+    };
+
+
+    /*
+     * Cek apakah percakapan ini sudah tersimpan.
+     * Jika sudah, update percakapan tersebut.
+     */
+
+    if (currentConversationId) {
+
+        const index = history.findIndex(
+            item => item.id === currentConversationId
+        );
+
+        if (index !== -1) {
+
+            history[index] = conversation;
+
+        }
+
+    }
+
+    else {
+
+        history.unshift(conversation);
+
+    }
+
+
+    // Simpan ID percakapan
+    currentConversationId = conversation.id;
+
+    saveActiveConversation();
+
+
+    // Simpan ke localStorage
+    localStorage.setItem(
+        "nexora_history",
+        JSON.stringify(history)
+    );
+}
+
+function saveActiveConversation() {
+
+    if (!currentTitle || currentConversation.length === 0) {
+        return;
+    }
+
+    localStorage.setItem(
+        "nexora_active_chat",
+        JSON.stringify({
+            id: currentConversationId,
+            title: currentTitle,
+            messages: currentConversation
+        })
+    );
+}
+
+function restoreActiveConversation() {
+
+    if (localStorage.getItem("nexora_start_new_chat") === "true") {
+        startNewConversation();
+        return;
+    }
+
+    const activeConversation = JSON.parse(
+        localStorage.getItem("nexora_active_chat")
+    );
+
+    if (!activeConversation || !Array.isArray(activeConversation.messages)) {
+        appendMessage("bot", welcomeMessage, false);
+        return;
+    }
+
+    currentConversation = activeConversation.messages;
+    currentTitle = activeConversation.title || "";
+    currentConversationId = activeConversation.id || null;
+
+    currentConversation.forEach(function(message) {
+        appendMessage(
+            message.sender,
+            message.text,
+            false,
+            message.voiceEnabled === true
+        );
+    });
+}
+
+function prepareHistoryNavigation() {
+    saveActiveConversation();
+}
+
+function startNewConversation() {
+    currentConversation = [];
+    currentTitle = "";
+    currentConversationId = null;
+    chatBox.innerHTML = "";
+
+    localStorage.removeItem("nexora_active_chat");
+    localStorage.removeItem("nexora_start_new_chat");
+
+    appendMessage("bot", welcomeMessage, false);
+}
+
+function startVoiceInput() {
+    if (!SpeechRecognition) {
+        alert("Fitur input suara belum didukung oleh browser ini. Gunakan Google Chrome atau Microsoft Edge.");
+        return;
+    }
+
+    if (isListening) {
+        speechRecognition.stop();
+        return;
+    }
+
+    speechRecognition = new SpeechRecognition();
+    speechRecognition.lang = "id-ID";
+    speechRecognition.interimResults = false;
+    speechRecognition.maxAlternatives = 1;
+
+    speechRecognition.onstart = function() {
+        isListening = true;
+        voiceButton.classList.add("is-listening");
+        voiceButton.textContent = "⏹";
+    };
+
+    speechRecognition.onresult = function(event) {
+        sendMessage(event.results[0][0].transcript, true);
+    };
+
+    speechRecognition.onerror = function(event) {
+        if (event.error !== "aborted" && event.error !== "no-speech") {
+            alert("Suara tidak dapat dikenali. Pastikan izin mikrofon telah diberikan.");
+        }
+    };
+
+    speechRecognition.onend = function() {
+        isListening = false;
+        voiceButton.classList.remove("is-listening");
+        voiceButton.textContent = "🎙";
+    };
+
+    speechRecognition.start();
+}
+
+function speakText(text) {
+    if (!("speechSynthesis" in window)) {
+        alert("Fitur pembaca suara belum didukung oleh browser ini.");
+        return;
+    }
+
+    window.speechSynthesis.cancel();
+
+    const speech = new SpeechSynthesisUtterance(text);
+    speech.lang = "id-ID";
+    speech.rate = 1;
+    window.speechSynthesis.speak(speech);
+}
+  </script>
+ </body>
+</html>

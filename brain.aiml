@@ -1,0 +1,763 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+
+   <category>
+        <pattern>HALO NEXORA</pattern>
+        <template>
+            Halo! Ada yang bisa saya bantu?
+        </template>
+    </category>
+
+    <category>
+        <pattern>SIAPA ANDA</pattern>
+        <template>
+            Saya adalah NEXORA, chatbot berbasis AIML.
+        </template>
+    </category>
+
+    <category>
+        <pattern>ANDA KENAL JUAN</pattern>
+        <template>Ya! saya sangat kenal, Juan adalah mahasiswa Informatika di Universitas Klabat</template>
+    </category>
+
+    <category>
+        <pattern>KELAS APA INI</pattern>
+        <template>Ini adalah Kelas Artificial Intelligen</template>
+    </category>
+
+    <category>
+        <pattern>P</pattern>
+        <template>y.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU CHATBOT</pattern>
+        <template>Chatbot adalah program yang dapat berinteraksi dengan manusia melalui percakapan.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU KOMPUTER</pattern>
+        <template>Komputer adalah perangkat elektronik yang dapat mengolah data menjadi informasi.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU INTERNET</pattern>
+        <template>Internet adalah jaringan global yang menghubungkan berbagai perangkat di seluruh dunia.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU WEBSITE</pattern>
+        <template>Website adalah kumpulan halaman yang dapat diakses melalui internet.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU HTML</pattern>
+        <template>HTML adalah bahasa markup yang digunakan untuk membuat struktur halaman web.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU CSS</pattern>
+        <template>CSS adalah bahasa yang digunakan untuk mengatur tampilan dan desain halaman web.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU JAVASCRIPT</pattern>
+        <template>JavaScript adalah bahasa pemrograman yang banyak digunakan untuk membuat halaman web menjadi interaktif.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU PYTHON</pattern>
+        <template>Python adalah bahasa pemrograman yang dikenal sederhana dan banyak digunakan dalam AI serta pengembangan aplikasi.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU DATABASE</pattern>
+        <template>Database adalah tempat untuk menyimpan dan mengelola data secara terstruktur.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU PROGRAMMING</pattern>
+        <template>Programming adalah proses membuat instruksi agar komputer dapat menjalankan tugas tertentu.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU ALGORITMA</pattern>
+        <template>Algoritma adalah langkah-langkah terstruktur untuk menyelesaikan suatu masalah.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU SOFTWARE</pattern>
+        <template>Software adalah perangkat lunak yang berisi program untuk menjalankan fungsi tertentu pada komputer.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU HARDWARE</pattern>
+        <template>Hardware adalah komponen fisik komputer yang dapat dilihat dan disentuh.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU CPU</pattern>
+        <template>CPU adalah komponen komputer yang bertugas memproses instruksi dan data.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU RAM</pattern>
+        <template>RAM adalah memori sementara yang digunakan komputer untuk menjalankan program dan memproses data.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU GPU</pattern>
+        <template>GPU adalah komponen yang dirancang untuk memproses grafik dan komputasi paralel.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU SSD</pattern>
+        <template>SSD adalah media penyimpanan yang menggunakan memori flash dan memiliki kecepatan tinggi.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU HDD</pattern>
+        <template>HDD adalah media penyimpanan yang menggunakan piringan magnetik untuk menyimpan data.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU WIFI</pattern>
+        <template>WiFi adalah teknologi yang memungkinkan perangkat terhubung ke jaringan secara nirkabel.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU IP ADDRESS</pattern>
+        <template>IP address adalah alamat yang digunakan untuk mengidentifikasi perangkat dalam jaringan.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU VPN</pattern>
+        <template>VPN adalah teknologi yang membuat koneksi jaringan lebih privat dengan mengenkripsi lalu lintas data.</template>
+    </category>
+
+    <category>
+        <pattern>COBA HITUNG 1 SAMPAI 10</pattern>
+        <template>1, 2, 3, 4, 5, 6, 7, 8, 9, 10</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU VIRUS KOMPUTER</pattern>
+        <template>Virus komputer adalah program berbahaya yang dapat mengganggu atau merusak sistem komputer.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU CYBER SECURITY</pattern>
+        <template>Cyber security adalah upaya melindungi sistem, jaringan, dan data dari ancaman digital.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU OOP</pattern>
+        <template>OOP adalah Object-Oriented Programming, yaitu paradigma pemrograman berbasis objek.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU CLASS</pattern>
+        <template>Class adalah cetak biru yang digunakan untuk membuat objek dalam pemrograman berorientasi objek.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU OBJECT</pattern>
+        <template>Object adalah instance atau hasil dari sebuah class.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU VARIABLE</pattern>
+        <template>Variable adalah tempat untuk menyimpan suatu nilai dalam program.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU FUNCTION</pattern>
+        <template>Function adalah blok kode yang dibuat untuk menjalankan tugas tertentu.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU LOOP</pattern>
+        <template>Loop adalah struktur program yang digunakan untuk menjalankan kode secara berulang.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU ERROR</pattern>
+        <template>Error adalah kondisi ketika program mengalami kesalahan sehingga tidak berjalan sesuai harapan.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU GITHUB</pattern>
+        <template>GitHub adalah platform untuk menyimpan, mengelola, dan berkolaborasi pada kode program.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU GIT</pattern>
+        <template>Git adalah sistem kontrol versi yang digunakan untuk melacak perubahan pada kode.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU REACT</pattern>
+        <template>React adalah library JavaScript yang digunakan untuk membangun antarmuka pengguna.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU VITE</pattern>
+        <template>Vite adalah tools pengembangan frontend yang menyediakan server pengembangan dengan proses yang cepat.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU BOOTSTRAP</pattern>
+        <template>Bootstrap adalah framework CSS yang menyediakan komponen siap pakai untuk membuat website responsif.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU API</pattern>
+        <template>API adalah antarmuka yang memungkinkan suatu aplikasi berkomunikasi dengan aplikasi atau layanan lain.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU MACHINE LEARNING</pattern>
+        <template>Machine learning adalah metode yang memungkinkan komputer belajar dari data untuk membuat prediksi atau keputusan.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU DEEP LEARNING</pattern>
+        <template>Deep learning adalah bagian dari machine learning yang menggunakan jaringan saraf dengan banyak lapisan.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU ROBOT</pattern>
+        <template>Robot adalah mesin yang dapat melakukan tugas secara otomatis atau berdasarkan perintah.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU SISTEM OPERASI</pattern>
+        <template>Sistem operasi adalah perangkat lunak utama yang mengatur perangkat keras dan menjalankan aplikasi.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU WINDOWS</pattern>
+        <template>Windows adalah sistem operasi komputer yang dikembangkan oleh Microsoft.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU ANDROID</pattern>
+        <template>Android adalah sistem operasi berbasis Linux yang banyak digunakan pada perangkat seluler.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU SMARTPHONE</pattern>
+        <template>Smartphone adalah telepon pintar yang memiliki kemampuan komputasi dan dapat menjalankan berbagai aplikasi.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU EMAIL</pattern>
+        <template>Email adalah layanan untuk mengirim dan menerima pesan melalui internet.</template>
+    </category>
+
+    <category>
+        <pattern>TERIMA KASIH</pattern>
+        <template>Sama-sama! Senang bisa membantu Anda.</template>
+    </category>
+
+    <category>
+        <pattern>SELAMAT TINGGAL</pattern>
+        <template>Sampai jumpa! Semoga hari Anda menyenangkan.</template>
+    </category>
+
+    <category>
+        <pattern>APA KEPANJANGAN AI</pattern>
+        <template>AI adalah singkatan dari Artificial Intelligence.</template>
+    </category>
+
+    <category>
+        <pattern>SIAPA YANG MEMBUAT AI</pattern>
+        <template>AI dikembangkan oleh banyak peneliti, ilmuwan, perusahaan, dan organisasi di seluruh dunia.</template>
+    </category>
+
+    <category>
+        <pattern>APA TUJUAN AI</pattern>
+        <template>Tujuan AI adalah membantu komputer melakukan tugas secara cerdas dan otomatis.</template>
+    </category>
+
+    <category>
+        <pattern>APAKAH AI BISA BERPIKIR</pattern>
+        <template>AI dapat memproses informasi dan menghasilkan respons, tetapi cara kerjanya berbeda dari pikiran manusia.</template>
+    </category>
+
+    <category>
+        <pattern>APAKAH AI BISA BELAJAR</pattern>
+        <template>Ya, sistem AI tertentu dapat belajar dari data menggunakan metode machine learning.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU GENERATIVE AI</pattern>
+        <template>Generative AI adalah AI yang dapat menghasilkan konten baru seperti teks, gambar, audio, dan kode.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU NLP</pattern>
+        <template>NLP adalah Natural Language Processing, yaitu teknologi AI untuk memahami dan memproses bahasa manusia.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU JARINGAN SARAF</pattern>
+        <template>Jaringan saraf adalah model komputasi yang terinspirasi dari cara kerja jaringan neuron pada otak.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU DATA TRAINING</pattern>
+        <template>Data training adalah data yang digunakan untuk melatih model AI.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU MODEL AI</pattern>
+        <template>Model AI adalah sistem yang telah dilatih untuk mengenali pola dan menghasilkan prediksi atau respons.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU ALGORITMA AI</pattern>
+        <template>Algoritma AI adalah serangkaian metode atau aturan yang digunakan sistem AI untuk memproses data dan menyelesaikan masalah.</template>
+    </category>
+
+    <category>
+        <pattern>APA MANFAAT AI</pattern>
+        <template>AI dapat membantu meningkatkan efisiensi, otomatisasi, analisis data, dan pengambilan keputusan.</template>
+    </category>
+
+    <category>
+        <pattern>APA KELEBIHAN AI</pattern>
+        <template>AI dapat bekerja cepat, memproses banyak data, dan melakukan tugas secara otomatis.</template>
+    </category>
+
+    <category>
+        <pattern>APA KEKURANGAN AI</pattern>
+        <template>AI dapat menghasilkan kesalahan, bergantung pada kualitas data, dan membutuhkan sumber daya komputasi.</template>
+    </category>
+
+    <category>
+        <pattern>APAKAH AI BERBAHAYA</pattern>
+        <template>AI dapat memiliki risiko jika digunakan secara tidak bertanggung jawab atau tanpa pengawasan yang tepat.</template>
+    </category>
+
+    <category>
+        <pattern>APAKAH AI AKAN MENGGANTIKAN MANUSIA</pattern>
+        <template>AI dapat menggantikan beberapa tugas manusia, tetapi banyak pekerjaan tetap membutuhkan kreativitas, empati, dan penilaian manusia.</template>
+    </category>
+
+    <category>
+        <pattern>APAKAH AI BISA MEMBUAT GAMBAR</pattern>
+        <template>Ya, Generative AI dapat digunakan untuk menghasilkan gambar berdasarkan instruksi pengguna.</template>
+    </category>
+
+    <category>
+        <pattern>APAKAH AI BISA MEMBUAT VIDEO</pattern>
+        <template>Ya, beberapa sistem AI dapat menghasilkan atau mengedit video.</template>
+    </category>
+
+    <category>
+        <pattern>APAKAH AI BISA MEMBUAT MUSIK</pattern>
+        <template>Ya, AI dapat digunakan untuk menghasilkan musik dan suara.</template>
+    </category>
+
+    <category>
+        <pattern>APAKAH AI BISA MENULIS</pattern>
+        <template>Ya, AI dapat membantu membuat, memperbaiki, dan merangkum tulisan.</template>
+    </category>
+
+    <category>
+        <pattern>APAKAH AI BISA MEMBUAT KODE</pattern>
+        <template>Ya, AI dapat membantu membuat, menjelaskan, dan memperbaiki kode program.</template>
+    </category>
+
+    <category>
+        <pattern>APAKAH AI BISA MENERJEMAHKAN</pattern>
+        <template>Ya, AI dapat membantu menerjemahkan teks ke berbagai bahasa.</template>
+    </category>
+
+    <category>
+        <pattern>APAKAH AI BISA BERBICARA</pattern>
+        <template>Ya, AI dapat menggunakan teknologi pemrosesan suara untuk memahami dan menghasilkan percakapan.</template>
+    </category>
+
+    <category>
+        <pattern>APAKAH AI BISA MENGENALI WAJAH</pattern>
+        <template>Ya, teknologi computer vision dapat digunakan untuk mengenali atau menganalisis wajah.</template>
+    </category>
+
+    <category>
+        <pattern>APAKAH AI BISA MENGENALI SUARA</pattern>
+        <template>Ya, AI dapat menggunakan speech recognition untuk mengubah suara menjadi teks atau memahami perintah suara.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU SPEECH RECOGNITION</pattern>
+        <template>Speech recognition adalah teknologi yang memungkinkan komputer mengenali ucapan manusia.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU COMPUTER VISION</pattern>
+        <template>Computer vision adalah bidang AI yang memungkinkan komputer menganalisis dan memahami informasi visual.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU ROBOT AI</pattern>
+        <template>Robot AI adalah robot yang menggunakan kecerdasan buatan untuk melakukan tugas secara lebih adaptif.</template>
+    </category>
+
+    <category>
+        <pattern>DIMANA AI DIGUNAKAN</pattern>
+        <template>AI digunakan dalam pendidikan, kesehatan, bisnis, industri, transportasi, keamanan, dan hiburan.</template>
+    </category>
+
+    <category>
+        <pattern>AI DIGUNAKAN DI PENDIDIKAN</pattern>
+        <template>Ya, AI dapat membantu pembelajaran, membuat materi, memberikan latihan, dan menganalisis hasil belajar.</template>
+    </category>
+
+    <category>
+        <pattern>AI DIGUNAKAN DI KESEHATAN</pattern>
+        <template>Ya, AI dapat membantu analisis medis, penelitian, pengelolaan data, dan berbagai layanan kesehatan.</template>
+    </category>
+
+    <category>
+        <pattern>AI DIGUNAKAN DI BISNIS</pattern>
+        <template>AI dapat digunakan untuk analisis data, otomatisasi, pelayanan pelanggan, dan rekomendasi.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU ETIKA AI</pattern>
+        <template>Etika AI adalah prinsip yang mengatur penggunaan AI agar aman, adil, transparan, dan bertanggung jawab.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU BIAS AI</pattern>
+        <template>Bias AI adalah kecenderungan sistem AI menghasilkan hasil yang tidak adil akibat data atau proses pengembangannya.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU HALUSINASI AI</pattern>
+        <template>Halusinasi AI adalah kondisi ketika AI menghasilkan informasi yang terdengar benar tetapi sebenarnya tidak akurat.</template>
+    </category>
+
+    <category>
+        <pattern>APAKAH AI SELALU BENAR</pattern>
+        <template>Tidak. AI dapat melakukan kesalahan sehingga informasi penting sebaiknya tetap diverifikasi.</template>
+    </category>
+
+    <category>
+        <pattern>APAKAH AI MEMBUTUHKAN DATA</pattern>
+        <template>Ya, banyak sistem AI membutuhkan data untuk dilatih atau digunakan dalam menghasilkan prediksi.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU DATASET</pattern>
+        <template>Dataset adalah kumpulan data yang digunakan untuk analisis atau pelatihan model AI.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU TRAINING AI</pattern>
+        <template>Training AI adalah proses melatih model menggunakan data agar model dapat mengenali pola.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU INFERENCE AI</pattern>
+        <template>Inference adalah proses ketika model AI yang sudah dilatih menghasilkan prediksi atau respons dari input baru.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU PROMPT</pattern>
+        <template>Prompt adalah instruksi atau masukan yang diberikan kepada AI untuk menghasilkan respons tertentu.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU PROMPT ENGINEERING</pattern>
+        <template>Prompt engineering adalah teknik menyusun instruksi agar AI menghasilkan respons yang lebih sesuai.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU LLM</pattern>
+        <template>LLM adalah Large Language Model, yaitu model AI yang dilatih untuk memahami dan menghasilkan bahasa manusia.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU EMBEDDING</pattern>
+        <template>Embedding adalah representasi data dalam bentuk angka yang memungkinkan AI memahami hubungan dan kemiripan antar informasi.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU AI GENERATIF</pattern>
+        <template>AI generatif adalah AI yang dapat menghasilkan konten baru berdasarkan pola yang dipelajarinya dari data.</template>
+    </category>
+
+    <category>
+        <pattern>APA MASA DEPAN AI</pattern>
+        <template>AI diperkirakan akan semakin banyak digunakan dalam berbagai bidang dan membantu manusia menyelesaikan berbagai tugas.</template>
+    </category>
+
+    <category>
+        <pattern>APAKAH AI PENTING</pattern>
+        <template>AI penting karena dapat membantu manusia mengolah informasi, mengotomatisasi pekerjaan, dan menyelesaikan berbagai masalah.</template>
+    </category>
+
+    <category>
+        <pattern>BAGAIMANA CARA BELAJAR AI</pattern>
+        <template>Mulailah dengan mempelajari dasar pemrograman, matematika, data, machine learning, dan praktik membuat proyek AI.</template>
+    </category>
+
+    <category>
+        <pattern>BAHASA PEMROGRAMAN UNTUK AI</pattern>
+        <template>Python adalah salah satu bahasa pemrograman yang paling banyak digunakan dalam pengembangan AI.</template>
+    </category>
+
+    <category>
+        <pattern>APAKAH AI GRATIS</pattern>
+        <template>Beberapa layanan AI gratis, sedangkan layanan lainnya memiliki batasan atau memerlukan biaya.</template>
+    </category>
+
+    <category>
+        <pattern>APAKAH AI MEMBUTUHKAN INTERNET</pattern>
+        <template>Tergantung sistemnya. AI berbasis cloud biasanya membutuhkan internet, sedangkan beberapa model dapat berjalan secara lokal.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU TEKNIK ARSITEKTUR</pattern>
+        <template>Teknik arsitektur adalah bidang yang mempelajari perancangan bangunan dengan memperhatikan fungsi, struktur, estetika, dan kenyamanan.</template>
+    </category>
+
+    <category>
+        <pattern>APA TUGAS ARSITEK</pattern>
+        <template>Arsitek bertugas merancang bangunan sesuai kebutuhan, fungsi, keamanan, dan estetika.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU DENAH</pattern>
+        <template>Denah adalah gambar yang menunjukkan tata letak ruang dalam sebuah bangunan dari pandangan atas.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU FASAD</pattern>
+        <template>Fasad adalah tampilan atau bagian luar sebuah bangunan yang terlihat dari sisi tertentu.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU ELEVASI</pattern>
+        <template>Elevasi adalah gambar yang menunjukkan tampak vertikal atau sisi bangunan.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU POTONGAN BANGUNAN</pattern>
+        <template>Potongan bangunan adalah gambar yang menunjukkan bagian dalam bangunan seolah-olah bangunan dipotong secara vertikal.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU SITE PLAN</pattern>
+        <template>Site plan adalah gambar yang menunjukkan posisi bangunan dan elemen lainnya pada suatu lahan.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU SKALA</pattern>
+        <template>Skala adalah perbandingan ukuran gambar dengan ukuran sebenarnya.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU SKALA ARSITEKTUR</pattern>
+        <template>Skala arsitektur digunakan untuk menggambarkan bangunan dengan ukuran yang lebih kecil atau lebih besar secara proporsional.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU STRUKTUR BANGUNAN</pattern>
+        <template>Struktur bangunan adalah sistem yang menopang dan menyalurkan beban bangunan ke tanah.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU FONDASI</pattern>
+        <template>Fondasi adalah bagian bangunan yang berfungsi meneruskan beban bangunan ke tanah.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU KOLOM</pattern>
+        <template>Kolom adalah elemen struktur vertikal yang berfungsi menopang beban bangunan.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU BALOK</pattern>
+        <template>Balok adalah elemen struktur horizontal yang menyalurkan beban menuju kolom atau tumpuan.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU PELAT LANTAI</pattern>
+        <template>Pelat lantai adalah elemen horizontal yang membentuk lantai atau bagian atap bangunan.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU ATAP</pattern>
+        <template>Atap adalah bagian bangunan yang berfungsi melindungi ruang dari hujan, panas, dan cuaca.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU DINDING</pattern>
+        <template>Dinding adalah elemen bangunan yang berfungsi sebagai pembatas ruang dan dapat membantu melindungi bangunan.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU PINTU</pattern>
+        <template>Pintu adalah elemen bangunan yang digunakan sebagai akses keluar dan masuk suatu ruang.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU JENDELA</pattern>
+        <template>Jendela adalah elemen bangunan yang memberikan pencahayaan, ventilasi, dan hubungan visual dengan luar.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU VENTILASI</pattern>
+        <template>Ventilasi adalah sistem atau bukaan yang memungkinkan pertukaran udara di dalam bangunan.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU PENCAHAYAAN ALAMI</pattern>
+        <template>Pencahayaan alami adalah penggunaan cahaya matahari untuk menerangi ruang bangunan.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU PENCAHAYAAN BUATAN</pattern>
+        <template>Pencahayaan buatan adalah penerangan yang berasal dari sumber seperti lampu.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU SIRKULASI HORIZONTAL</pattern>
+        <template>Sirkulasi horizontal adalah pergerakan antar ruang pada lantai yang sama, seperti melalui koridor.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU SIRKULASI VERTIKAL</pattern>
+        <template>Sirkulasi vertikal adalah pergerakan antar lantai menggunakan tangga, lift, atau ramp.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU RAMP</pattern>
+        <template>Ramp adalah bidang miring yang digunakan untuk menghubungkan dua ketinggian berbeda.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU TANGGA</pattern>
+        <template>Tangga adalah elemen sirkulasi vertikal yang menghubungkan lantai yang berbeda.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU ESTETIKA ARSITEKTUR</pattern>
+        <template>Estetika arsitektur adalah pertimbangan keindahan dan visual dalam perancangan bangunan.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU FUNGSI BANGUNAN</pattern>
+        <template>Fungsi bangunan adalah tujuan utama penggunaan bangunan sesuai kebutuhan penggunanya.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU ERGONOMI</pattern>
+        <template>Ergonomi adalah ilmu yang mempertimbangkan kenyamanan, keamanan, dan kemampuan manusia dalam menggunakan ruang atau benda.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU ANTROPOMETRI</pattern>
+        <template>Antropometri adalah ilmu yang mempelajari ukuran dan proporsi tubuh manusia sebagai dasar perancangan.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU ARSITEKTUR TROPIS</pattern>
+        <template>Arsitektur tropis adalah pendekatan desain yang menyesuaikan bangunan dengan iklim tropis seperti panas, hujan, dan kelembapan.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU ARSITEKTUR MODERN</pattern>
+        <template>Arsitektur modern umumnya menekankan fungsi, bentuk sederhana, dan penggunaan teknologi serta material modern.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU ARSITEKTUR TRADISIONAL</pattern>
+        <template>Arsitektur tradisional adalah desain bangunan yang berkembang berdasarkan budaya, adat, dan kondisi lokal.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU ARSITEKTUR BERKELANJUTAN</pattern>
+        <template>Arsitektur berkelanjutan adalah pendekatan perancangan yang mempertimbangkan lingkungan, efisiensi energi, dan keberlanjutan sumber daya.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU GREEN BUILDING</pattern>
+        <template>Green building adalah bangunan yang dirancang untuk mengurangi dampak terhadap lingkungan dan menggunakan sumber daya secara efisien.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU MATERIAL BANGUNAN</pattern>
+        <template>Material bangunan adalah bahan yang digunakan untuk membangun suatu bangunan, seperti beton, baja, kayu, dan kaca.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU BETON</pattern>
+        <template>Beton adalah material konstruksi yang umumnya terdiri dari semen, agregat, air, dan bahan tambahan tertentu.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU BAJA</pattern>
+        <template>Baja adalah material konstruksi yang memiliki kekuatan tinggi dan banyak digunakan pada struktur bangunan.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU KAYU</pattern>
+        <template>Kayu adalah material alami yang dapat digunakan untuk struktur, lantai, dinding, pintu, dan elemen interior.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU KACA</pattern>
+        <template>Kaca adalah material yang sering digunakan pada jendela, fasad, pintu, dan elemen dekoratif bangunan.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU INTERIOR</pattern>
+        <template>Interior adalah bagian dalam bangunan yang mencakup ruang, furnitur, material, warna, dan elemen dekoratif.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU EKSTERIOR</pattern>
+        <template>Eksterior adalah bagian luar bangunan yang mencakup fasad, taman, area luar, dan elemen lainnya.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU BIM</pattern>
+        <template>BIM adalah Building Information Modeling, yaitu metode digital untuk membuat dan mengelola informasi bangunan.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU AUTOCAD</pattern>
+        <template>AutoCAD adalah perangkat lunak yang digunakan untuk membuat gambar teknik dan desain.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU SKETCHUP</pattern>
+        <template>SketchUp adalah perangkat lunak pemodelan 3D yang banyak digunakan untuk membuat desain arsitektur.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU REVIT</pattern>
+        <template>Revit adalah perangkat lunak BIM yang digunakan untuk merancang dan mengelola informasi bangunan secara digital.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU RENDERING</pattern>
+        <template>Rendering adalah proses menghasilkan gambar visual dari model 3D agar terlihat lebih realistis.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU MODEL 3D</pattern>
+        <template>Model 3D adalah representasi digital tiga dimensi dari suatu objek atau bangunan.</template>
+    </category>
+
+    <category>
+        <pattern>APA ITU KONSEP ARSITEKTUR</pattern>
+        <template>Konsep arsitektur adalah gagasan utama yang menjadi dasar dalam proses perancangan sebuah bangunan.</template>
+    </category>
+
+</aiml>
